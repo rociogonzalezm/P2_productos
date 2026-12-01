@@ -3,9 +3,9 @@ export default function SearchPage(props){
         <div id="searcher">
             <h2 id="catalogo"> Este es el catálogo de productos:</h2>
             <input id="filtro"></input>
-            <button id="buscador"></button>
+            <button id="buscador" onClick={props.onClick}>Buscar</button>
             <div id="productosresultados">
-                {map}
+                
             </div>
 
         </div>
