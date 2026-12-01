@@ -1,9 +1,9 @@
 export default function SearchPage(){
     return(
-        <div id="buscador">
-            <h2></h2>
-            <input></input>
-            <button></button>
+        <div id="searcher">
+            <h2 id="catalogo"> Este es el catálogo de productos:</h2>
+            <input id="filtro"></input>
+            <button id="buscador"></button>
 
         </div>
     )
