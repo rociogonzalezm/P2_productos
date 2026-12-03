@@ -10,7 +10,9 @@ import { useState } from 'react'
 function App() {
   console.log("que falla")
   const[productos, setProductos] = useState(mockdata.products)
+  const[filtro, setFiltro] = useState("")
   console.log(productos)
+  console.log(filtro)
 
   async function callServer(){
     if (CONFIG.use_server){
@@ -34,7 +36,7 @@ function App() {
   return (
     <>
       <Header/>
-      <SearchPage theproducts={productos} onClick={callServer}/>
+      <SearchPage theproducts={productos} onClick={callServer} onChange={setFiltro}/>
       <Spinner id="mySpinner" className="loading" animation="border" role="status">
       <span className="visually-hidden">Loading...</span>
       </Spinner>

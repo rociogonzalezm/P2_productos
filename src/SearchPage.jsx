@@ -3,7 +3,7 @@ export default function SearchPage(props){
     return(
         <div id="searcher">
             <h2 id="catalogo"> Este es el catálogo de productos:</h2>
-            <input id="filtro"></input>
+            <input id="filtro" placeholder="Introduce el nombre del producto" onChange={(e)=>props.onChange(e.target.value)}/>
             <button id="buscador" onClick={props.onClick}>Buscar</button>
             <div id="productosresultados">
             <ul>
