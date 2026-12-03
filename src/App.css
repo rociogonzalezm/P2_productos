@@ -4,6 +4,10 @@
   padding: 2rem;
   text-align: center;
 }
+#foto{
+  height:150px;
+  width:150px;
+}
 
 .logo {
   height: 6em;

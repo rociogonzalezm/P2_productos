@@ -5,14 +5,15 @@ export default function SearchPage(props){
             <h2 id="catalogo"> Este es el catálogo de productos:</h2>
             <input id="filtro"></input>
             <button id="buscador" onClick={props.onClick}>Buscar</button>
+            <div id="productosresultados">
             <ul>
                 {props.theproducts.map((i)=>{
-                    return( <li  key={i.id}>
+                    return( <li  className="miproducto" key={i.id} >
                             <Card style={{ width: '18rem' }}>
                                 
                                 <Card.Body>
                                     <Card.Title>{i.title}</Card.Title>
-                                    <img src={i.image} alt={"imagen del usuario " + i.firstName}/>
+                                    <img id="foto" src={i.images}  alt={"imagen del usuario " + i.firstName}/>
                                     <Card.Text>
                                     {i.description}
                                     </Card.Text>
@@ -23,6 +24,7 @@ export default function SearchPage(props){
                     )
                 })}
             </ul>
+            </div>
       
 
         </div>
